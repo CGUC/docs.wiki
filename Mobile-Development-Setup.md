@@ -1,5 +1,3 @@
-# Mobile Development Setup
-
 This page includes all you need to know to get started with mobile development
 
 ## The stack
