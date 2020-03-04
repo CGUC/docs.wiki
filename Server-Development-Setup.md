@@ -58,6 +58,13 @@ We're following traditional [MVC](https://www.tutorialspoint.com/mvc_framework/m
 
 We'll place all controllers in the `controllers` folder, and all model definitions in the `models` folder. Example models and controllers exist so you can see how they are implemented.
 
+## Useful commands
+|Command|Description|
+|-------|-----------|
+|`npm test`| Run the test suite |
+|`npm run code-format`| Runs eslint and prettier, auto-correcting issues|
+|`npm run code-format-check`| Runs eslint and prettier, checking for errors without auto-correcting them|
+
 ## Server administration
 There are a few administrative tools that are useful to make sure the production server is running and verifying or editting production data.
 
