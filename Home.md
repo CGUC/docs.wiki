@@ -1,5 +1,5 @@
 # Skybunk Documentation
-Skybunk is a social application used in University Residences in order to help facilitate community.
+Skybunk is a social application used in University Residences in order to help facilitate community. Originally built for use in Conrad Grebel University College, Skybunk is available to any residence.
 
 ***
 Skybunk is composed of the following components, each self-contained in their own repository.
