@@ -21,6 +21,14 @@ This app communicates with our [server](https://github.com/cguc/skybunk-server) 
 
 ## Architecture
 Full views are placed in `views` folder, reusable components are placed in `components` folder. The entry point is `App.js` and we are using [react-navigation](https://reactnavigation.org/) to handle app flow (navigation)
-___
 
+## Useful commands
+|Command|Description|
+|-------|-----------|
+|`npm test`| Run the test suite |
+|`npm run code-format`| Runs eslint and prettier, auto-correcting issues|
+|`npm run code-format-check`| Runs eslint and prettier, checking for errors without auto-correcting them|
+
+---
 This project was bootstrapped with [Create React Native App](https://github.com/react-community/create-react-native-app). Here is a [guide](https://github.com/react-community/create-react-native-app/blob/master/react-native-scripts/template/README.md) of common tasks for a CRNA project
+
